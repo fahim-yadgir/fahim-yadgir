@@ -12,7 +12,7 @@
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=7DD3FC&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+decisions;Python+%7C+SQL+%7C+Power+BI+%7C+Excel;Data+Analysis+%7C+Visualization+%7C+Insights;Also+dabble+in+Frontend+Development+%F0%9F%92%BB" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=7DD3FC&center=true&vCenter=true&width=600&lines=Turning+raw+data+into+decisions;Python+%7C+SQL+%7C+Power+BI+%7C+Excel;Data+Analysis+%7C+Visualization+%7C+Insights;Also+building+Frontend+%26+Software+Products+%F0%9F%92%BB" alt="Typing SVG"/>
 
 </div>
 
@@ -23,7 +23,7 @@
 ```javascript
 const fahim = {
   role: "Data Analyst",
-  secondarySkill: "Frontend Developer",
+  secondarySkill: "Frontend / Software Developer",
   education: "BCA · SGPA 9.67",
   location: "Pune, India",
   coreStack: [
@@ -53,11 +53,13 @@ const fahim = {
 
 ## 🔥 Current Updates
 
-- 🔭 **Currently working on:** _(add your latest project here, e.g. an end-to-end Power BI + SQL dashboard)_
-- 🌱 **Currently learning:** _(e.g. advanced SQL, DAX, Tableau, statistics, or React)_
-- 📊 **Latest project:** _(add project name + link)_
+- 🔭 **Currently working on:** [GymOpsFlow](https://gymopsflow.problixa.com/) (live gym management app) and [RestroDesk](https://restaurant-software.fyfy3790.workers.dev/) (restaurant management system)
+- 🌱 **Currently learning:** Next.js, Capacitor (web to mobile apps) and advanced SQL
+- 📊 **Latest project:** [Hospital Data Analysis](https://github.com/fahim-yadgir/Hospital-Data-Analysis-project), an end-to-end SQL + Python + Power BI analysis
 - 💼 **Open to:** Data Analyst roles, internships, and freelance projects
 - 📫 **Reach me:** fahimyadgir07@gmail.com
+
+---
 
 ## 🚀 Featured Projects
 
@@ -132,8 +134,8 @@ Cleaned banking and transaction data and used SQL, Pandas, and Power BI to gener
 
 ### 📉 Customer Churn Analysis
 
-<a href="https://github.com/fahim-yadgir/Customer-Churn-Analysis">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=fahim-yadgir&repo=Customer-Churn-Analysis&theme=nord&border_color=7dd3fc" width="100%"/>
+<a href="https://github.com/fahim-yadgir/Customer-Analysis-Chrun-Proejct">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=fahim-yadgir&repo=Customer-Analysis-Chrun-Proejct&theme=nord&border_color=7dd3fc" width="100%"/>
 </a>
 
 Analyzed customer behavior and transaction patterns to identify churn-related insights using SQL, Python, Pandas, and Power BI.
@@ -155,10 +157,48 @@ A responsive wedding and decoration website built with React, Vite and Tailwind 
 <a href="https://website-wedding-and-decorations.fahimyadgir07.workers.dev/">
   🌐 Live Demo
 </a>
-
-<br>
-
+&nbsp;|&nbsp;
 <a href="https://github.com/fahim-yadgir/Wedding-and-Decoration-using-react">
+  📂 GitHub Repository
+</a>
+
+`React` `Vite` `Tailwind CSS` `JavaScript` `Cloudflare Workers`
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+### 🏋️ GymOpsFlow
+
+A gym management app, launched in the market and in use at several gyms. The frontend is built with React and Tailwind CSS.
+
+<a href="https://gymopsflow.problixa.com/">
+  🌐 Live Product
+</a>
+
+`React` `Tailwind CSS` `HTML` `CSS` `JavaScript`
+
+</td>
+
+<td width="50%" valign="top">
+
+### 🍽️ RestroDesk (Restaurant Management System)
+
+<a href="https://github.com/fahim-yadgir/Restaurant-software">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=fahim-yadgir&repo=Restaurant-software&theme=nord&border_color=7dd3fc" width="100%"/>
+</a>
+
+A restaurant management and POS frontend with offline use and subscription-based access.
+
+<a href="https://restaurant-software.fyfy3790.workers.dev/">
+  🌐 Live Demo
+</a>
+&nbsp;|&nbsp;
+<a href="https://github.com/fahim-yadgir/Restaurant-software">
   📂 GitHub Repository
 </a>
 
@@ -176,8 +216,7 @@ A responsive wedding and decoration website built with React, Vite and Tailwind 
 ### 📊 Data Analytics
 
 <p>
-<img src="https://skillicons.dev/icons?i=python" alt="Python"/>
-<img src="https://skillicons.dev/icons?i=mysql" alt="MySQL"/>
+<img src="https://skillicons.dev/icons?i=python,mysql" alt="Python, MySQL"/>
 <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white" alt="Pandas"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" alt="NumPy"/>
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white" alt="Matplotlib"/>
@@ -191,7 +230,7 @@ A responsive wedding and decoration website built with React, Vite and Tailwind 
 ### 💻 Programming Languages
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,cpp,java,js,php" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=python,js,php" alt="Languages"/>
 </p>
 
 ### 🎨 Frontend Development
