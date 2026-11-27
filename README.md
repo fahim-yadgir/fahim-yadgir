@@ -54,7 +54,7 @@ const fahim = {
 ## 🔥 Current Updates
 
 - 🔭 **Currently working on:** [GymOpsFlow](https://gymopsflow.problixa.com/) (live gym management app) and [RestroDesk](https://restaurant-software.fyfy3790.workers.dev/) (restaurant management system)
-- 🌱 **Currently learning:** Next.js, Capacitor (web to mobile apps) ,Tabluae,and advanced SQL and Python 
+- 🌱 **Currently learning:** Next.js, Capacitor (web to mobile apps) , Tabluae, and advanced SQL and Python 
 - 📊 **Latest project:** [Hospital Data Analysis](https://github.com/fahim-yadgir/Hospital-Data-Analysis-project), an end-to-end SQL + Python + Power BI analysis
 - 💼 **Open to:** Data Analyst roles, internships, and freelance projects, Software development
 - 📫 **Reach me:** fahimyadgir07@gmail.com
