@@ -41,7 +41,7 @@ const fahim = {
     "JavaScript",
     "React",
     "Tailwind CSS",
-    "PHP",
+    "php",
     "Vite"
   ],
   projects: "16+",
